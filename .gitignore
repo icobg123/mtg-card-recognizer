@@ -1,0 +1,57 @@
+# Data and Model Files
+/data/
+/mtg-dataset/
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# Training and Development
+/runs/
+/datasets/
+/mobile_models/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environments
+/venv/
+/.venv/
+env/
+.env
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and System Files
+.idea/
+.vscode/
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and Temporary Files
+*.log
+*.tmp
+*.temp
+/logs/
+
+# Training Datasets (YOLOv8)
+MTG Card Scanner.v2i.yolov8/
+MTG Cards.v2i.yolov8/
+*.v2i.yolov8/
+
+# Organized Directories (keep for now)
+/legacy/
+/training/
+/utils/
+
+# Claude Code
+.claude
